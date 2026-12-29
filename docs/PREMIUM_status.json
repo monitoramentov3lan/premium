@@ -2,7 +2,7 @@
   "garagem": "PREMIUM",
   "online": 0,
   "offline": "ERRO",
-  "last_update": "2026-12-29T01:27:38.986570-03:00",
+  "last_update": "2026-12-29T01:57:26.820919-03:00",
   "panel_url": "N/A",
   "tgs_history": [],
   "antenas": [
@@ -10,8 +10,8 @@
       "nome": "antena1",
       "ip": "172.54.81.101",
       "status": "online",
-      "ultimo_ping": "29/12/2026 01:17:56",
-      "ultima_alteracao": "29/12/2026 01:17:41",
+      "ultimo_ping": "29/12/2026 01:47:47",
+      "ultima_alteracao": "29/12/2026 01:41:21",
       "detalhes": "HTTP 200 OK"
     }
   ]
