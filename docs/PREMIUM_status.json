@@ -2,17 +2,17 @@
   "garagem": "PREMIUM",
   "online": 0,
   "offline": "ERRO",
-  "last_update": "2026-12-29T03:57:26.775172-03:00",
+  "last_update": "2026-12-29T04:28:16.444417-03:00",
   "panel_url": "N/A",
   "tgs_history": [],
   "antenas": [
     {
       "nome": "antena1",
       "ip": "172.54.81.101",
-      "status": "offline",
-      "ultimo_ping": "29/12/2026 03:47:45",
-      "ultima_alteracao": "29/12/2026 03:47:45",
-      "detalhes": "Inacessível: HTTPConnectionPool(host='172.54.81.101', port=80): Max retries exceeded with url"
+      "status": "online",
+      "ultimo_ping": "29/12/2026 04:18:37",
+      "ultima_alteracao": "29/12/2026 04:18:02",
+      "detalhes": "HTTP 200 OK"
     }
   ]
 }
